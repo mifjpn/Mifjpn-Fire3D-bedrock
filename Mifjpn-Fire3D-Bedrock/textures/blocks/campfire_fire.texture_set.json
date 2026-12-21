@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "campfire_fire",
+    "metalness_emissive_roughness": "campfire_fire_mer",
+    "normal": "campfire_fire_normal"
+  }
+}

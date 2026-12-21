@@ -1,0 +1,50 @@
+[
+  {
+    "flipbook_texture": "textures/blocks/fire_0",
+    "atlas_tile": "fire_0",
+    "ticks_per_frame": 1,
+    "blend_frames": true
+  },
+  {
+    "flipbook_texture": "textures/blocks/fire_1",
+    "atlas_tile": "fire_1",
+    "ticks_per_frame": 1,
+    "blend_frames": true
+  },
+  {
+    "flipbook_texture": "textures/blocks/soul_fire_0",
+    "atlas_tile": "soul_fire_0",
+    "ticks_per_frame": 1,
+    "blend_frames": true
+  },
+  {
+    "flipbook_texture": "textures/blocks/soul_fire_1",
+    "atlas_tile": "soul_fire_1",
+    "ticks_per_frame": 1,
+    "blend_frames": true
+  },
+  {
+    "flipbook_texture": "textures/blocks/campfire_fire",
+    "atlas_tile": "campfire_fire",
+    "ticks_per_frame": 1,
+    "blend_frames": true
+  },
+  {
+    "flipbook_texture": "textures/blocks/soul_campfire_fire",
+    "atlas_tile": "soul_campfire_fire",
+    "ticks_per_frame": 1,
+    "blend_frames": true
+  },
+  {
+    "flipbook_texture": "textures/blocks/campfire_log_lit",
+    "atlas_tile": "campfire_log_lit",
+    "ticks_per_frame": 4,
+    "blend_frames": true
+  },
+  {
+    "flipbook_texture": "textures/blocks/soul_campfire_log_lit",
+    "atlas_tile": "soul_campfire_log_lit",
+    "ticks_per_frame": 4,
+    "blend_frames": true
+  }
+]

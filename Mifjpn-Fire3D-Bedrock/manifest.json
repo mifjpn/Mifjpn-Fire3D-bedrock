@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn Fire3D PBR (Bedrock)",
+    "description": "3D Relief PBR Flames, Counter-Sway Turbulent Advection, Pulsing Campfire Logs & Helical Ember Particles for Bedrock 26.0+",
+    "uuid": "1d91ca9b-b39a-5f16-9a40-4f689410cad4",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "13deb13f-e7c7-5b0e-8fcf-b3c9fb634455",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}
