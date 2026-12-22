@@ -8,8 +8,6 @@
 
 Procedural **128x128 3D-Relief PBR Fire, Campfire & Torch Overlay (`Mifjpn-Fire3D-Bedrock.mcpack`)** engineered for **Minecraft Bedrock Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部画像を使用せず、流体乱流ドメインワープ・逆位相ボルテックス揺らぎ・立体曲率法線（`_normal`）・黒体放射発光マップ（`_mer`）・3D螺旋火の粉パーティクルを `NumPy` + `Pillow` から自動合成する、統合版 **Minecraft Bedrock Edition 26.0+** 向けの立体炎＆焚き火 PBR オーバーレイパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
@@ -32,9 +30,6 @@ Procedural **128x128 3D-Relief PBR Fire, Campfire & Torch Overlay (`Mifjpn-Fire3
 | :--- | :--- |
 | **`Mifjpn-Fire3D-Bedrock.mcpack`** | Compiled Bedrock 26.0+ 128x 3D-relief fire, campfire & torch PBR overlay |
 | `Mifjpn-Fire3D-Bedrock/` | Unpacked textures, `.texture_set.json`, `flipbook_textures.json` & 3D vortex particles |
-| `fire3d_solver.py` | Periodic turbulent advection, lateral sway perturbation & DirectX normal/MER solver |
-| `fire3d_materials.py` | Sculpted campfire logs, 8-frame breathing ember cracks, 3D torches & split-flame icon |
-| `build_fire3d_bedrock.py` | Flipbook/particle pipeline generator & `.mcpack` packager |
 
 ---
 
